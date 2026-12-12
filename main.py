@@ -5,7 +5,7 @@ Writes the one-line entry to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output/entry.txt). Standard library only.
 
 The gate wants UTF-8 text of 1 to 200 characters; the line below
-is 96 characters on a single line, newline included in the file.
+is 95 characters on a single line, 96 bytes with the newline.
 """
 
 import os
